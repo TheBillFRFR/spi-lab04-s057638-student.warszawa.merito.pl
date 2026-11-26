@@ -1,0 +1,1 @@
+﻿Repozytorium zdalne to wersja projektu przechowywana na zewnętrznym serwerze, takim jak GitHub, która umożliwia współpracę wielu programistom oraz bezpieczne tworzenie kopii zapasowych kodu. Dzięki niemu można łatwo synchronizować swoje lokalne zmiany za pomocą poleceń git push oraz pobierać aktualną wersję pracy zespołu przy użyciu git pull.
